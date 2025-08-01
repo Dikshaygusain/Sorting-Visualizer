@@ -37,7 +37,7 @@
 ### 1️⃣ Clone the Repository  
 
 ```
-git clone https://github.com/chiraghalan/Sorting-Visualizer.git
+git clone https://github.com/Dikshaygusain/Sorting-Visualizer
 ```
 2️⃣ Navigate to the Project Directory
 ```
@@ -156,7 +156,7 @@ git push origin feature-name
 Open a Pull Request 🚀
 
 📬 Contact & Support
-📧 Email:halanchirag@gmail.com
+📧 Email:dikshaygusain9568@gmail.com
 
 
 
